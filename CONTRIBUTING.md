@@ -1,25 +1,51 @@
-# Diretrizes de Contribuição
+# Contributing Guidelines
 
-Obrigado por querer contribuir com o projeto! Estas orientações ajudam a tornar as contribuições fáceis de revisar e manter.
+All contributions, bug reports, bug fixes, documentation improvements, enhancements, and ideas are welcome.
 
-## Como contribuir
+Thank you for your interest in contributing to this project! These guidelines help make contributions easy to review and maintain.
 
-1. Confira as issues existentes para evitar trabalho duplicado. Para mudanças grandes, abra uma issue antes para alinhar a proposta.
-2. Faça um fork do repositório e crie uma branch com um nome descritivo, como `adiciona-calculadora-juros`.
-3. Implemente uma mudança por vez e mantenha o escopo do pull request claro.
-4. Teste a alteração localmente. Para a calculadora, execute `bash simple-interest.sh` e confira entradas válidas, valores decimais e entradas inválidas.
-5. Faça commits com mensagens curtas e descritivas.
-6. Abra um pull request para a branch `main`, explicando o que mudou, por que mudou e como foi testado. Inclua links para issues relacionadas e imagens quando forem úteis.
+## Ways to Contribute
 
-## Relatando problemas
+You can participate in the project in any of the following ways:
 
-Abra uma issue com um título claro e inclua os passos para reproduzir o problema, o resultado esperado e o resultado observado. Remova senhas, tokens e quaisquer dados pessoais antes de publicar logs ou capturas de tela.
+- **Bug Reports**: Let us know if you find unexpected behavior, calculation errors, or edge cases in the script.
+- **Bug Fixes**: Submit pull requests that resolve open issues or correct defects in the code.
+- **Documentation Improvements**: Fix typos, clarify instructions, add usage examples, or keep `README.md` and comments up to date.
+- **Enhancements**: Propose or implement improvements to functionality, usability, validation, or readability.
+- **Ideas**: Share suggestions, feature concepts, or feedback to help improve the project.
 
-## Padrões para alterações
+## How to Contribute
 
-- Prefira mudanças simples, legíveis e compatíveis com o objetivo educacional do projeto.
-- Atualize a documentação quando o comportamento ou o uso mudar.
-- Não inclua dependências sem necessidade; o script usa Bash e `awk`.
-- Seja cordial nas revisões e siga o [Código de Conduta](CODE_OF_CONDUCT.md).
+1. Check existing issues to avoid duplicate work. For larger changes, open an issue first to align on the proposal.
+2. Fork the repository and create a branch with a descriptive name, such as `add-interest-calculator` or `fix-input-validation`.
+3. Keep pull requests focused on one clear change at a time.
+4. Test your changes locally. For the calculator, run `bash simple-interest.sh` and verify valid inputs, decimal values, and invalid inputs.
+5. Write short, descriptive commit messages.
+6. Open a pull request against the `main` branch explaining what changed, why it changed, and how it was tested. Link any related issues and include screenshots when helpful.
 
-Os mantenedores podem pedir ajustes ou explicações antes de aceitar uma contribuição.
+## Reporting Bugs
+
+Open an issue with a clear title and include:
+
+- Steps to reproduce the problem
+- The expected result
+- The observed result
+
+Please remove passwords, tokens, and any personal data before posting logs or screenshots.
+
+## Suggesting Enhancements and Ideas
+
+Open an issue describing the motivation behind your enhancement or idea, the proposed behavior, and the expected benefit to users or learners.
+
+## Documentation Improvements
+
+Documentation improvements are always appreciated. Feel free to submit fixes for typos, clearer usage examples, and updates to `README.md` or inline comments whenever script behavior or usage changes.
+
+## Standards for Changes
+
+- Keep changes simple, readable, and aligned with the educational goal of the project.
+- Update the documentation when behavior or usage changes.
+- Do not add unnecessary dependencies; the script uses Bash and `awk`.
+- Be respectful during reviews and follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+Maintainers may ask for adjustments or clarification before accepting a contribution.
